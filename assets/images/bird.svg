@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 96" role="img" aria-label="Temporary bird sprite">
+  <ellipse cx="54" cy="52" rx="42" ry="30" fill="#ffd451"/>
+  <ellipse cx="40" cy="44" rx="10" ry="8" fill="#fff3c3"/>
+  <path d="M27 51 C16 44 14 32 28 26 C41 21 57 28 61 40 Z" fill="#f3a127"/>
+  <path d="M91 48 L118 58 L91 67 C84 61 84 54 91 48 Z" fill="#ff9b49"/>
+  <ellipse cx="58" cy="40" rx="20" ry="17" fill="#fff0b0"/>
+  <circle cx="69" cy="37" r="6" fill="#16314a"/>
+  <circle cx="71" cy="35" r="2" fill="#ffffff"/>
+  <path d="M78 50 L101 55 L78 61 C73 57 73 53 78 50 Z" fill="#f78a2d"/>
+  <path d="M56 73 C66 80 84 81 94 73" fill="none" stroke="#d18420" stroke-width="6" stroke-linecap="round"/>
+</svg>

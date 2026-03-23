@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flapi Burd</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page-shell">
+    <section class="game-card">
+      <div class="title-row">
+        <div>
+          <p class="eyebrow">Arcade Prototype</p>
+          <h1>Flapi Burd</h1>
+        </div>
+        <button id="muteButton" class="secondary-button" type="button" aria-pressed="false">
+          Sound: On
+        </button>
+      </div>
+
+      <div class="game-layout">
+        <div class="canvas-wrap">
+          <canvas
+            id="gameCanvas"
+            width="480"
+            height="720"
+            aria-label="Flapi Burd game area"
+          ></canvas>
+
+          <div id="overlay" class="overlay">
+            <div class="overlay-card">
+              <p class="overlay-tag">Tap, click, or press space</p>
+              <h2 id="overlayTitle">Ready to fly?</h2>
+              <p id="overlayMessage">
+                Dodge the pipes, collect points, and keep Burd in the air.
+              </p>
+              <button id="startButton" class="primary-button" type="button">Start Game</button>
+            </div>
+          </div>
+        </div>
+
+        <aside class="side-panel">
+          <div class="score-panel">
+            <p class="panel-label">Score</p>
+            <p id="scoreValue" class="score-value">0</p>
+          </div>
+
+          <div class="score-panel">
+            <p class="panel-label">Best</p>
+            <p id="bestScoreValue" class="score-value">0</p>
+          </div>
+
+          <div class="instructions">
+            <h2>How to play</h2>
+            <p>Press <strong>Space</strong>, click, or tap to flap.</p>
+            <p>Fly through pipe gaps and beat your best score.</p>
+            <p>Press <strong>R</strong> after game over to restart fast.</p>
+          </div>
+
+          <div class="asset-note">
+            <h2>Temporary assets</h2>
+            <p>
+              This build uses placeholder images and generated sound effects so you can swap
+              in your own files later without changing the game logic.
+            </p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

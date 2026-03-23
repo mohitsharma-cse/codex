@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 94 400" role="img" aria-label="Temporary pipe sprite">
+  <defs>
+    <linearGradient id="pipeBody" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4ebd59"/>
+      <stop offset="45%" stop-color="#7ee26f"/>
+      <stop offset="100%" stop-color="#46a84d"/>
+    </linearGradient>
+    <linearGradient id="pipeCap" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3c8f43"/>
+      <stop offset="100%" stop-color="#77d768"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="0" width="74" height="400" rx="10" fill="url(#pipeBody)"/>
+  <rect x="0" y="0" width="94" height="32" rx="10" fill="url(#pipeCap)"/>
+  <rect x="18" y="0" width="9" height="400" fill="#96ee86" opacity="0.45"/>
+  <rect x="67" y="0" width="10" height="400" fill="#2f7f37" opacity="0.4"/>
+</svg>
